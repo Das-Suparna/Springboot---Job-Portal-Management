@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+
+input {
+  @apply w-[400px] border border-gray-200 py-2 px-6 bg-zinc-100/40;
+}
+
+/* globals.css */
+html, body {
+  transition: background-color 0.3s, color 0.3s; /* Smooth transition */
+}
+
+html {
+  --background-light: #f8f9fa; /* Light theme background */
+  --text-light: #000;
+  --background-dark: #121212; /* Dark theme background */
+  --text-dark: #f7f6f2;
+}
+
+body {
+  background-color: var(--background-light);
+  color: var(--text-light);
+}
+
+html.dark body {
+  background-color: var(--background-dark);
+  color: var(--text-dark);
+}
+
+/* Sidebar and card color adjustments for both themes */
+.sidebar {
+  background-color: var(--background-light);
+ 
+}
+
+html.dark .sidebar {
+  background-color: #1e1e1e;
+}
+
+.card {
+  background-color: #fff;
+}
+
+html.dark .card {
+  background-color: #404040;
+}
+
+
+
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.nav {
+  padding: 10px;
+  background: #222;
+}
+
+.nav a {
+  color: white;
+  margin-right: 10px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+}
