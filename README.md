@@ -4,10 +4,7 @@
 
 **A full-stack recruitment platform connecting students with career opportunities, powered by Spring Boot and Next.js.**
 
-![Python](https://shields.io)
-![Java](https://shields.io)
-![Spring Boot](https://shields.io)
-![Next.js](https://shields.io)
+`☕ Java` • `🍃 Spring Boot` • `▲ Next.js` • `🐍 Python`
 
 </div>
 
